@@ -39,7 +39,7 @@ import minerra from "./company/minerra.png";
 
 import brickWall from "./textures/brick-wall.jpg";
 
-import projSunaina from "./projects/sunaina.jpg";
+import projSunaina from "./projects/sunaina-portfolio.jpg";
 import projDadashree from "./projects/dadashree.jpg";
 /* Emperia Omni ships as an 8s loop. The mp4 is 1080x1080 / 2.8MB; the
    equivalent gif is 460x460 / 9MB, so the video wins on both size and
